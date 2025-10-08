@@ -1,0 +1,22 @@
+# General
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Build outputs
+target/
+
+# Logs
+logs/
+*.log
+
+# Env/Secrets
+.env
+.env.*.local
+
+# Others
+*.swp
+*.swo
